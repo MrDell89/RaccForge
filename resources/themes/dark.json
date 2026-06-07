@@ -1,0 +1,24 @@
+{
+  "name": "Dark (Default)",
+  "id": "dark",
+  "colors": {
+    "background": "#1E1E1E",
+    "surface": "#252526",
+    "surface_alt": "#2D2D2D",
+    "border": "#444444",
+    "accent": "#007ACC",
+    "accent_hover": "#1B6EC2",
+    "text_primary": "#CCCCCC",
+    "text_secondary": "#888888",
+    "text_keyword": "#9CDCFE",
+    "selection": "#094771",
+    "canvas_background": "#2A2A2A",
+    "grid_line": "#3A3A3A",
+    "grid_major": "#505050",
+    "page_background": "#F0F0F0",
+    "page_border": "#333333",
+    "widget_selected_border": "#007ACC",
+    "widget_handle": "#FFFFFF",
+    "status_bar": "#007ACC"
+  }
+}
